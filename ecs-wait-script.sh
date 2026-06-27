@@ -11,8 +11,8 @@ function die() {
 
 function testCommands() {
     [ ! -z "$(command -v jq)" ] || die "The 'jq' command is missing."
-    [ ! -z "$(command -v aws)" ] || die "The the 'aws' command is missing."
-    [ ! -z "$(command -v date)" ] || die "The the 'date' command is missing."
+    [ ! -z "$(command -v aws)" ] || die "The 'aws' command is missing."
+    [ ! -z "$(command -v date)" ] || die "The 'date' command is missing."
 }
 
 function describeService() {
